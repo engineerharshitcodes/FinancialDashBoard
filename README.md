@@ -17,6 +17,15 @@ A role-based backend system for managing financial records and generating dashbo
   * **VIEWER** → View dashboard only
 
 ---
+## 🛠️ Tech Stack
+
+* Node.js
+* Express.js
+* MongoDB + Mongoose
+* JWT Authentication
+* Bcrypt (password hashing)
+  
+---
 
 ### 👥 User Management
 
@@ -57,15 +66,6 @@ A role-based backend system for managing financial records and generating dashbo
 
 ---
 
-## 🛠️ Tech Stack
-
-* Node.js
-* Express.js
-* MongoDB + Mongoose
-* JWT Authentication
-* Bcrypt (password hashing)
-
----
 
 ## 📁 Folder Structure
 
