@@ -26,6 +26,9 @@ A role-based backend system for managing financial records and generating dashbo
 * Bcrypt (password hashing)
   
 ---
+Live API URL--> 
+https://financialdashboard-1-d7o6.onrender.com
+---
 
 ### 👥 User Management
 
